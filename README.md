@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0204-count-primes) |
+| [0485-max-consecutive-ones](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1254-number-of-closed-islands](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/1267-count-servers-that-communicate) |
