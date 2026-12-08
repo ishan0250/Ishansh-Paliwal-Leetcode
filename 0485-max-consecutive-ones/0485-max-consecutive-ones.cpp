@@ -4,8 +4,8 @@ public:
         int n=nums.size();
         int currentCount =0;
         int maxCount=0;
-        for(int i=0;i<n;i++){
-            if(nums[i]==1){
+        for(auto num:nums){
+            if(num==1){
                 currentCount++;
                 maxCount=max(maxCount,currentCount);
             }
