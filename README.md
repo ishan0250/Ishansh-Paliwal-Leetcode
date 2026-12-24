@@ -103,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0319-bulb-switcher) |
 | [0507-perfect-number](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0507-perfect-number) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
@@ -411,4 +412,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ishan0250/Ishansh-Paliwal-Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
